@@ -21,4 +21,4 @@ async function validate() {
     }
 }
 
-validate();
+validate(); 
