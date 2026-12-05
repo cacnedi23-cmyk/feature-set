@@ -1,4 +1,4 @@
-import fs from 'fs';
+ import fs from 'fs';
 
 import stringify from 'fast-json-stable-stringify';
 
