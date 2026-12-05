@@ -1,4 +1,4 @@
- # [`feature-set`](https://github.com/web-platform-dx/feature-set): exploring the set of interoperable features of the web platform
+  # [`feature-set`](https://github.com/web-platform-dx/feature-set): exploring the set of interoperable features of the web platform
 
 By the W3C WebDX Community Group and contributors
 
