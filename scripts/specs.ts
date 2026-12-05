@@ -67,4 +67,4 @@ if (errors) {
     process.exit(1);
 } else {
     console.log(`${checked} features checked, no errors`);
-}
+} 
