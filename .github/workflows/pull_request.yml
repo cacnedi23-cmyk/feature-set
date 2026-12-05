@@ -1,4 +1,4 @@
-name: web-features
+ name: web-features
 
 on:
   pull_request:
