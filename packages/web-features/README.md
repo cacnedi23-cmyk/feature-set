@@ -1,4 +1,4 @@
-# Curated list of Web platform features
+ # Curated list of Web platform features
 
 This package is experimental, expect frequent breaking changes!
 
