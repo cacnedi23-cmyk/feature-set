@@ -1,4 +1,4 @@
-# Exploring the set of interoperable features in the Web Platform
+ # Exploring the set of interoperable features in the Web Platform
 
 ## Background
 
